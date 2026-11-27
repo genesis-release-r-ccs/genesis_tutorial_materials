@@ -1,5 +1,6 @@
 [INPUT]
 cvfile             = ../3_sort/param{}.ene # input cv file
+targetfile         = target{}.ene          # target ene file
 
 [OUTPUT]
 fenefile           = fene.dat  
