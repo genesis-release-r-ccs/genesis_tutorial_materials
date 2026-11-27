@@ -1,0 +1,742 @@
+atom     1   MET  GBTL  GBTL  56.0385     0.1118  P
+atom     2   MET   MET   MET  75.1543     0.0000  P
+atom     3   GLY  GBBL  GBBL  56.0385     0.0000  P
+atom     4   SER  GBML  GBML  56.0385     0.0000  P
+atom     5   SER   SER   SER  31.0287     0.0000  P
+atom     6   ASN  GBML  GBML  56.0385     0.0000  P
+atom     7   ASN   ASN   ASN  58.0543     0.0000  P
+atom     8   GLY  GBBL  GBBL  56.0385     0.0000  P
+atom     9   ALA  ABBL  ABBL  71.0732     0.0000  P
+atom    10   ASP  GBML  GBML  56.0385     0.0000  P
+atom    11   ASP   ASP   ASP  58.0258    -0.1118  P
+atom    12   ASN  GBML  GBML  56.0385     0.0000  P
+atom    13   ASN   ASN   ASN  58.0543     0.0000  P
+atom    14   ALA  ABBL  ABBL  71.0732     0.0000  P
+atom    15   HIS  GBML  GBML  56.0385     0.0000  P
+atom    16   HIS   HI1   HI1  26.0378     0.0000  P
+atom    17   HIS   HI2   HI2  27.0256     0.0000  P
+atom    18   HIS   HI3   HI3  28.0335     0.0000  P
+atom    19   ASN  GBML  GBML  56.0385     0.0000  P
+atom    20   ASN   ASN   ASN  58.0543     0.0000  P
+atom    21   ASN  GBML  GBML  56.0385     0.0000  P
+atom    22   ASN   ASN   ASN  58.0543     0.0000  P
+atom    23   ALA  ABBL  ABBL  71.0732     0.0000  P
+atom    24   PHE  GBMS  GBMS  56.0385     0.0000  P
+atom    25   PHE   PH1   XYR  33.5575     0.0000  P
+atom    26   PHE   PH2   BER  19.5275     0.0000  P
+atom    27   PHE   PH3   BER  19.5275     0.0000  P
+atom    28   PHE   PH4   BER  19.5275     0.0000  P
+atom    29   GLY  GBBS  GBBS  56.0385     0.0000  P
+atom    30   GLY  GBBL  GBBL  56.0385     0.0000  P
+atom    31   GLY  GBBL  GBBL  56.0385     0.0000  P
+atom    32   LYS  GBML  GBML  56.0385     0.0000  P
+atom    33   LYS   LY1   LY1  42.0804     0.0000  P
+atom    34   LYS   LY2   LY2  31.0572     0.1118  P
+atom    35   ASN  GBML  GBML  56.0385     0.0000  P
+atom    36   ASN   ASN   ASN  58.0543     0.0000  P
+atom    37   PRO  GBML  GBML  56.0385     0.0000  P
+atom    38   PRO   PRO   PRO  42.0804     0.0000  P
+atom    39   GLY  GBBL  GBBL  56.0385     0.0000  P
+atom    40   ILE  GBML  GBML  56.0385     0.0000  P
+atom    41   ILE   ILE   ILE  57.1151     0.0000  P
+atom    42   GLY  GBBL  GBBL  56.0385     0.0000  P
+atom    43   ASN  GBML  GBML  56.0385     0.0000  P
+atom    44   ASN   ASN   ASN  58.0543     0.0000  P
+atom    45   THR  GBML  GBML  56.0385     0.0000  P
+atom    46   THR   THR   THR  45.0555     0.0000  P
+atom    47   SER  GBML  GBML  56.0385     0.0000  P
+atom    48   SER   SER   SER  31.0287     0.0000  P
+atom    49   GLY  GBBL  GBBL  56.0385     0.0000  P
+atom    50   ALA  ABBS  ABBS  71.0732     0.0000  P
+atom    51   GLY  GBBS  GBBS  56.0385     0.0000  P
+atom    52   SER  GBML  GBML  56.0385     0.0000  P
+atom    53   SER   SER   SER  31.0287     0.0000  P
+atom    54   ASN  GBML  GBML  56.0385     0.0000  P
+atom    55   ASN   ASN   ASN  58.0543     0.0000  P
+atom    56   GLY  GBBL  GBBL  56.0385     0.0000  P
+atom    57   SER  GBML  GBML  56.0385     0.0000  P
+atom    58   SER   SER   SER  31.0287     0.0000  P
+atom    59   ALA  ABBL  ABBL  71.0732     0.0000  P
+atom    60   SER  GBML  GBML  56.0385     0.0000  P
+atom    61   SER   SER   SER  31.0287     0.0000  P
+atom    62   SER  GBML  GBML  56.0385     0.0000  P
+atom    63   SER   SER   SER  31.0287     0.0000  P
+atom    64   ASN  GBML  GBML  56.0385     0.0000  P
+atom    65   ASN   ASN   ASN  58.0543     0.0000  P
+atom    66   ARG  GBML  GBML  56.0385     0.0000  P
+atom    67   ARG   AR1   AR1  42.0804     0.0000  P
+atom    68   ARG   AR2   AR2  59.0706     0.1118  P
+atom    69   GLY  GBBL  GBBL  56.0385     0.0000  P
+atom    70   ASN  GBML  GBML  56.0385     0.0000  P
+atom    71   ASN   ASN   ASN  58.0543     0.0000  P
+atom    72   SER  GBML  GBML  56.0385     0.0000  P
+atom    73   SER   SER   SER  31.0287     0.0000  P
+atom    74   ASN  GBML  GBML  56.0385     0.0000  P
+atom    75   ASN   ASN   ASN  58.0543     0.0000  P
+atom    76   GLY  GBBL  GBBL  56.0385     0.0000  P
+atom    77   TRP  GBML  GBML  56.0385     0.0000  P
+atom    78   TRP   TR1   TR1  39.0567     0.0000  P
+atom    79   TRP   TR2   TR2  38.0488     0.0000  P
+atom    80   TRP   TR3   TR3  53.0634     0.0000  P
+atom    81   SER  GBML  GBML  56.0385     0.0000  P
+atom    82   SER   SER   SER  31.0287     0.0000  P
+atom    83   TRP  GBML  GBML  56.0385     0.0000  P
+atom    84   TRP   TR1   TR1  39.0567     0.0000  P
+atom    85   TRP   TR2   TR2  38.0488     0.0000  P
+atom    86   TRP   TR3   TR3  53.0634     0.0000  P
+atom    87   SER  GBML  GBML  56.0385     0.0000  P
+atom    88   SER   SER   SER  31.0287     0.0000  P
+atom    89   ASN  GBML  GBML  56.0385     0.0000  P
+atom    90   ASN   ASN   ASN  58.0543     0.0000  P
+atom    91   LYS  GBML  GBML  56.0385     0.0000  P
+atom    92   LYS   LY1   LY1  42.0804     0.0000  P
+atom    93   LYS   LY2   LY2  31.0572     0.1118  P
+atom    94   PRO  GBML  GBML  56.0385     0.0000  P
+atom    95   PRO   PRO   PRO  42.0804     0.0000  P
+atom    96   HIS  GBML  GBML  56.0385     0.0000  P
+atom    97   HIS   HI1   HI1  26.0378     0.0000  P
+atom    98   HIS   HI2   HI2  27.0256     0.0000  P
+atom    99   HIS   HI3   HI3  28.0335     0.0000  P
+atom   100   LYS  GBML  GBML  56.0385     0.0000  P
+atom   101   LYS   LY1   LY1  42.0804     0.0000  P
+atom   102   LYS   LY2   LY2  31.0572     0.1118  P
+atom   103   ASN  GBML  GBML  56.0385     0.0000  P
+atom   104   ASN   ASN   ASN  58.0543     0.0000  P
+atom   105   ASP  GBML  GBML  56.0385     0.0000  P
+atom   106   ASP   ASP   ASP  58.0258    -0.1118  P
+atom   107   GLY  GBBL  GBBL  56.0385     0.0000  P
+atom   108   PHE  GBML  GBML  56.0385     0.0000  P
+atom   109   PHE   PH1   XYR  33.5575     0.0000  P
+atom   110   PHE   PH2   BER  19.5275     0.0000  P
+atom   111   PHE   PH3   BER  19.5275     0.0000  P
+atom   112   PHE   PH4   BER  19.5275     0.0000  P
+atom   113   HIS  GBMS  GBMS  56.0385     0.0000  P
+atom   114   HIS   HI1   HI1  26.0378     0.0000  P
+atom   115   HIS   HI2   HI2  27.0256     0.0000  P
+atom   116   HIS   HI3   HI3  28.0335     0.0000  P
+atom   117   SER  GBMS  GBMS  56.0385     0.0000  P
+atom   118   SER   SER   SER  31.0287     0.0000  P
+atom   119   ASP  GBML  GBML  56.0385     0.0000  P
+atom   120   ASP   ASP   ASP  58.0258    -0.1118  P
+atom   121   GLY  GBBL  GBBL  56.0385     0.0000  P
+atom   122   SER  GBML  GBML  56.0385     0.0000  P
+atom   123   SER   SER   SER  31.0287     0.0000  P
+atom   124   TYR  GBML  GBML  56.0385     0.0000  P
+atom   125   TYR   TY1   XYR  33.5575     0.0000  P
+atom   126   TYR   TY2   BER  19.5275     0.0000  P
+atom   127   TYR   TY3   PHR  35.5275     0.0000  P
+atom   128   TYR   TY4   BER  19.5275     0.0000  P
+atom   129   HIS  GBML  GBML  56.0385     0.0000  P
+atom   130   HIS   HI1   HI1  26.0378     0.0000  P
+atom   131   HIS   HI2   HI2  27.0256     0.0000  P
+atom   132   HIS   HI3   HI3  28.0335     0.0000  P
+atom   133   ILE  GBML  GBML  56.0385     0.0000  P
+atom   134   ILE   ILE   ILE  57.1151     0.0000  P
+atom   135   THR  GBML  GBML  56.0385     0.0000  P
+atom   136   THR   THR   THR  45.0555     0.0000  P
+atom   137   PHE  GBML  GBML  56.0385     0.0000  P
+atom   138   PHE   PH1   XYR  33.5575     0.0000  P
+atom   139   PHE   PH2   BER  19.5275     0.0000  P
+atom   140   PHE   PH3   BER  19.5275     0.0000  P
+atom   141   PHE   PH4   BER  19.5275     0.0000  P
+atom   142   HIS  GBML  GBML  56.0385     0.0000  P
+atom   143   HIS   HI1   HI1  26.0378     0.0000  P
+atom   144   HIS   HI2   HI2  27.0256     0.0000  P
+atom   145   HIS   HI3   HI3  28.0335     0.0000  P
+atom   146   GLY  GBBL  GBBL  56.0385     0.0000  P
+atom   147   ASP  GBML  GBML  56.0385     0.0000  P
+atom   148   ASP   ASP   ASP  58.0258    -0.1118  P
+atom   149   ASN  GBML  GBML  56.0385     0.0000  P
+atom   150   ASN   ASN   ASN  58.0543     0.0000  P
+atom   151   ASN  GBML  GBML  56.0385     0.0000  P
+atom   152   ASN   ASN   ASN  58.0543     0.0000  P
+atom   153   SER  GBML  GBML  56.0385     0.0000  P
+atom   154   SER   SER   SER  31.0287     0.0000  P
+atom   155   LYS  GBML  GBML  56.0385     0.0000  P
+atom   156   LYS   LY1   LY1  42.0804     0.0000  P
+atom   157   LYS   LY2   LY2  31.0572     0.1118  P
+atom   158   PRO  GBML  GBML  56.0385     0.0000  P
+atom   159   PRO   PRO   PRO  42.0804     0.0000  P
+atom   160   LYS  GBML  GBML  56.0385     0.0000  P
+atom   161   LYS   LY1   LY1  42.0804     0.0000  P
+atom   162   LYS   LY2   LY2  31.0572     0.1118  P
+atom   163   PRO  GBML  GBML  56.0385     0.0000  P
+atom   164   PRO   PRO   PRO  42.0804     0.0000  P
+atom   165   GLY  GBBL  GBBL  56.0385     0.0000  P
+atom   166   GLY  GBBL  GBBL  56.0385     0.0000  P
+atom   167   ASN  GBML  GBML  56.0385     0.0000  P
+atom   168   ASN   ASN   ASN  58.0543     0.0000  P
+atom   169   SER  GBML  GBML  56.0385     0.0000  P
+atom   170   SER   SER   SER  31.0287     0.0000  P
+atom   171   GLY  GBBL  GBBL  56.0385     0.0000  P
+atom   172   ASN  GBML  GBML  56.0385     0.0000  P
+atom   173   ASN   ASN   ASN  58.0543     0.0000  P
+atom   174   ARG  GBML  GBML  56.0385     0.0000  P
+atom   175   ARG   AR1   AR1  42.0804     0.0000  P
+atom   176   ARG   AR2   AR2  59.0706     0.1118  P
+atom   177   GLY  GBBL  GBBL  56.0385     0.0000  P
+atom   178   ASN  GBML  GBML  56.0385     0.0000  P
+atom   179   ASN   ASN   ASN  58.0543     0.0000  P
+atom   180   ASN  GBML  GBML  56.0385     0.0000  P
+atom   181   ASN   ASN   ASN  58.0543     0.0000  P
+atom   182   GLY  GBBL  GBBL  56.0385     0.0000  P
+atom   183   ASP  GBML  GBML  56.0385     0.0000  P
+atom   184   ASP   ASP   ASP  58.0258    -0.1118  P
+atom   185   GLY  GBBL  GBBL  56.0385     0.0000  P
+atom   186   ALA  ABBL  ABBL  71.0732     0.0000  P
+atom   187   SER  GBML  GBML  56.0385     0.0000  P
+atom   188   SER   SER   SER  31.0287     0.0000  P
+atom   189   SER  GBML  GBML  56.0385     0.0000  P
+atom   190   SER   SER   SER  31.0287     0.0000  P
+atom   191   HIS  GBML  GBML  56.0385     0.0000  P
+atom   192   HIS   HI1   HI1  26.0378     0.0000  P
+atom   193   HIS   HI2   HI2  27.0256     0.0000  P
+atom   194   HIS   HI3   HI3  28.0335     0.0000  P
+atom   195   HIS  GBML  GBML  56.0385     0.0000  P
+atom   196   HIS   HI1   HI1  26.0378     0.0000  P
+atom   197   HIS   HI2   HI2  27.0256     0.0000  P
+atom   198   HIS   HI3   HI3  28.0335     0.0000  P
+atom   199   HIS  GBML  GBML  56.0385     0.0000  P
+atom   200   HIS   HI1   HI1  26.0378     0.0000  P
+atom   201   HIS   HI2   HI2  27.0256     0.0000  P
+atom   202   HIS   HI3   HI3  28.0335     0.0000  P
+atom   203   HIS  GBML  GBML  56.0385     0.0000  P
+atom   204   HIS   HI1   HI1  26.0378     0.0000  P
+atom   205   HIS   HI2   HI2  27.0256     0.0000  P
+atom   206   HIS   HI3   HI3  28.0335     0.0000  P
+atom   207   HIS  GBML  GBML  56.0385     0.0000  P
+atom   208   HIS   HI1   HI1  26.0378     0.0000  P
+atom   209   HIS   HI2   HI2  27.0256     0.0000  P
+atom   210   HIS   HI3   HI3  28.0335     0.0000  P
+atom   211   HIS  GBTL  GBTL  56.0385    -0.1118  P
+atom   212   HIS   HI1   HI1  26.0378     0.0000  P
+atom   213   HIS   HI2   HI2  27.0256     0.0000  P
+atom   214   HIS   HI3   HI3  28.0335     0.0000  P
+
+
+bond     1     3 # GBM-GBB
+bond     3     4 # GBB-GBM
+bond     4     6 # GBM-GBM
+bond     6     8 # GBM-GBB
+bond     8     9 # GBB-ABB
+bond     9    10 # ABB-GBM
+bond    10    12 # GBM-GBM
+bond    12    14 # GBM-ABB
+bond    14    15 # ABB-GBM
+bond    15    19 # GBM-GBM
+bond    19    21 # GBM-GBM
+bond    21    23 # GBM-ABB
+bond    23    24 # ABB-GBM
+bond    24    29 # GBM-GBB
+bond    29    30 # GBB-GBB
+bond    30    31 # GBB-GBB
+bond    31    32 # GBB-GBM
+bond    32    35 # GBM-GBM
+bond    35    37 # GBM-GBM
+bond    37    39 # GBM-GBB
+bond    39    40 # GBB-GBM
+bond    40    42 # GBM-GBB
+bond    42    43 # GBB-GBM
+bond    43    45 # GBM-GBM
+bond    45    47 # GBM-GBM
+bond    47    49 # GBM-GBB
+bond    49    50 # GBB-ABB
+bond    50    51 # ABB-GBB
+bond    51    52 # GBB-GBM
+bond    52    54 # GBM-GBM
+bond    54    56 # GBM-GBB
+bond    56    57 # GBB-GBM
+bond    57    59 # GBM-ABB
+bond    59    60 # ABB-GBM
+bond    60    62 # GBM-GBM
+bond    62    64 # GBM-GBM
+bond    64    66 # GBM-GBM
+bond    66    69 # GBM-GBB
+bond    69    70 # GBB-GBM
+bond    70    72 # GBM-GBM
+bond    72    74 # GBM-GBM
+bond    74    76 # GBM-GBB
+bond    76    77 # GBB-GBM
+bond    77    81 # GBM-GBM
+bond    81    83 # GBM-GBM
+bond    83    87 # GBM-GBM
+bond    87    89 # GBM-GBM
+bond    89    91 # GBM-GBM
+bond    91    94 # GBM-GBM
+bond    94    96 # GBM-GBM
+bond    96   100 # GBM-GBM
+bond   100   103 # GBM-GBM
+bond   103   105 # GBM-GBM
+bond   105   107 # GBM-GBB
+bond   107   108 # GBB-GBM
+bond   108   113 # GBM-GBM
+bond   113   117 # GBM-GBM
+bond   117   119 # GBM-GBM
+bond   119   121 # GBM-GBB
+bond   121   122 # GBB-GBM
+bond   122   124 # GBM-GBM
+bond   124   129 # GBM-GBM
+bond   129   133 # GBM-GBM
+bond   133   135 # GBM-GBM
+bond   135   137 # GBM-GBM
+bond   137   142 # GBM-GBM
+bond   142   146 # GBM-GBB
+bond   146   147 # GBB-GBM
+bond   147   149 # GBM-GBM
+bond   149   151 # GBM-GBM
+bond   151   153 # GBM-GBM
+bond   153   155 # GBM-GBM
+bond   155   158 # GBM-GBM
+bond   158   160 # GBM-GBM
+bond   160   163 # GBM-GBM
+bond   163   165 # GBM-GBB
+bond   165   166 # GBB-GBB
+bond   166   167 # GBB-GBM
+bond   167   169 # GBM-GBM
+bond   169   171 # GBM-GBB
+bond   171   172 # GBB-GBM
+bond   172   174 # GBM-GBM
+bond   174   177 # GBM-GBB
+bond   177   178 # GBB-GBM
+bond   178   180 # GBM-GBM
+bond   180   182 # GBM-GBB
+bond   182   183 # GBB-GBM
+bond   183   185 # GBM-GBB
+bond   185   186 # GBB-ABB
+bond   186   187 # ABB-GBM
+bond   187   189 # GBM-GBM
+bond   189   191 # GBM-GBM
+bond   191   195 # GBM-GBM
+bond   195   199 # GBM-GBM
+bond   199   203 # GBM-GBM
+bond   203   207 # GBM-GBM
+bond   207   211 # GBM-GBM
+
+bond     1     2 # GBM-MET
+bond     4     5 # GBM-SER
+bond     6     7 # GBM-ASN
+bond    10    11 # GBM-ASP
+bond    12    13 # GBM-ASN
+bond    15    16 # GBM-HI1
+bond    16    17 # HI1-HI2
+bond    16    18 # HI1-HI3
+bond    17    18 # HI2-HI3
+bond    19    20 # GBM-ASN
+bond    21    22 # GBM-ASN
+bond    24    25 # GBM-PH1
+bond    25    26 # PH1-PH2
+bond    26    27 # PH2-PH3
+bond    27    28 # PH3-PH4
+bond    28    25 # PH4-PH1
+bond    32    33 # GBM-LY1
+bond    33    34 # LY1-LY2
+bond    35    36 # GBM-ASN
+bond    37    38 # GBM-PRO
+bond    40    41 # GBM-ILE
+bond    43    44 # GBM-ASN
+bond    45    46 # GBM-THR
+bond    47    48 # GBM-SER
+bond    52    53 # GBM-SER
+bond    54    55 # GBM-ASN
+bond    57    58 # GBM-SER
+bond    60    61 # GBM-SER
+bond    62    63 # GBM-SER
+bond    64    65 # GBM-ASN
+bond    66    67 # GBM-AR1
+bond    67    68 # AR1-AR2
+bond    70    71 # GBM-ASN
+bond    72    73 # GBM-SER
+bond    74    75 # GBM-ASN
+bond    77    78 # GBM-TR1
+bond    78    79 # TR1-TR2
+bond    78    80 # TR1-TR3
+bond    79    80 # TR2-TR3
+bond    81    82 # GBM-SER
+bond    83    84 # GBM-TR1
+bond    84    85 # TR1-TR2
+bond    84    86 # TR1-TR3
+bond    85    86 # TR2-TR3
+bond    87    88 # GBM-SER
+bond    89    90 # GBM-ASN
+bond    91    92 # GBM-LY1
+bond    92    93 # LY1-LY2
+bond    94    95 # GBM-PRO
+bond    96    97 # GBM-HI1
+bond    97    98 # HI1-HI2
+bond    97    99 # HI1-HI3
+bond    98    99 # HI2-HI3
+bond   100   101 # GBM-LY1
+bond   101   102 # LY1-LY2
+bond   103   104 # GBM-ASN
+bond   105   106 # GBM-ASP
+bond   108   109 # GBM-PH1
+bond   109   110 # PH1-PH2
+bond   110   111 # PH2-PH3
+bond   111   112 # PH3-PH4
+bond   112   109 # PH4-PH1
+bond   113   114 # GBM-HI1
+bond   114   115 # HI1-HI2
+bond   114   116 # HI1-HI3
+bond   115   116 # HI2-HI3
+bond   117   118 # GBM-SER
+bond   119   120 # GBM-ASP
+bond   122   123 # GBM-SER
+bond   124   125 # GBM-TY1
+bond   125   126 # TY1-TY2
+bond   126   127 # TY2-TY3
+bond   127   128 # TY3-TY4
+bond   128   125 # TY4-TY1
+bond   129   130 # GBM-HI1
+bond   130   131 # HI1-HI2
+bond   130   132 # HI1-HI3
+bond   131   132 # HI2-HI3
+bond   133   134 # GBM-ILE
+bond   135   136 # GBM-THR
+bond   137   138 # GBM-PH1
+bond   138   139 # PH1-PH2
+bond   139   140 # PH2-PH3
+bond   140   141 # PH3-PH4
+bond   141   138 # PH4-PH1
+bond   142   143 # GBM-HI1
+bond   143   144 # HI1-HI2
+bond   143   145 # HI1-HI3
+bond   144   145 # HI2-HI3
+bond   147   148 # GBM-ASP
+bond   149   150 # GBM-ASN
+bond   151   152 # GBM-ASN
+bond   153   154 # GBM-SER
+bond   155   156 # GBM-LY1
+bond   156   157 # LY1-LY2
+bond   158   159 # GBM-PRO
+bond   160   161 # GBM-LY1
+bond   161   162 # LY1-LY2
+bond   163   164 # GBM-PRO
+bond   167   168 # GBM-ASN
+bond   169   170 # GBM-SER
+bond   172   173 # GBM-ASN
+bond   174   175 # GBM-AR1
+bond   175   176 # AR1-AR2
+bond   178   179 # GBM-ASN
+bond   180   181 # GBM-ASN
+bond   183   184 # GBM-ASP
+bond   187   188 # GBM-SER
+bond   189   190 # GBM-SER
+bond   191   192 # GBM-HI1
+bond   192   193 # HI1-HI2
+bond   192   194 # HI1-HI3
+bond   193   194 # HI2-HI3
+bond   195   196 # GBM-HI1
+bond   196   197 # HI1-HI2
+bond   196   198 # HI1-HI3
+bond   197   198 # HI2-HI3
+bond   199   200 # GBM-HI1
+bond   200   201 # HI1-HI2
+bond   200   202 # HI1-HI3
+bond   201   202 # HI2-HI3
+bond   203   204 # GBM-HI1
+bond   204   205 # HI1-HI2
+bond   204   206 # HI1-HI3
+bond   205   206 # HI2-HI3
+bond   207   208 # GBM-HI1
+bond   208   209 # HI1-HI2
+bond   208   210 # HI1-HI3
+bond   209   210 # HI2-HI3
+bond   211   212 # GBM-HI1
+bond   212   213 # HI1-HI2
+bond   212   214 # HI1-HI3
+bond   213   214 # HI2-HI3
+
+angleparam     1     3     4 10.0 130.0000 # GBM GBB GBM
+angleparam     3     1     2  -1  111.7804 # GBB GBM MET
+angleparam     3     4     6 10.0 130.0000 # GBB GBM GBM
+angleparam     3     4     5  -1  108.4058 # GBB GBM SER
+angleparam     4     6     8 10.0 130.0000 # GBM GBM GBB
+angleparam     6     4     5  -1  103.7092 # GBM GBM SER
+angleparam     4     6     7  -1  140.8876 # GBM GBM ASN
+angleparam     6     8     9 10.0 130.0000 # GBM GBB ABB
+angleparam     8     6     7  -1   96.7895 # GBB GBM ASN
+angleparam     8     9    10 10.0 130.0000 # GBB ABB GBM
+angleparam     9    10    12 10.0 130.0000 # ABB GBM GBM
+angleparam     9    10    11  -1   69.6361 # ABB GBM ASP
+angleparam    10    12    14 10.0 130.0000 # GBM GBM ABB
+angleparam    12    10    11  -1  141.7889 # GBM GBM ASP
+angleparam    10    12    13  -1   97.7706 # GBM GBM ASN
+angleparam    12    14    15 10.0 130.0000 # GBM ABB GBM
+angleparam    14    12    13  -1  164.7693 # ABB GBM ASN
+angleparam    14    15    19 10.0 130.0000 # ABB GBM GBM
+angleparam    14    15    16  -1  106.8957 # ABB GBM HI1
+angleparam    15    19    21 10.0 130.0000 # GBM GBM GBM
+angleparam    19    15    16  -1  121.1747 # GBM GBM HI1
+angleparam    15    19    20  -1  108.1048 # GBM GBM ASN
+angleparam    19    21    23 10.0 130.0000 # GBM GBM ABB
+angleparam    21    19    20  -1   82.5083 # GBM GBM ASN
+angleparam    19    21    22  -1  148.2149 # GBM GBM ASN
+angleparam    21    23    24  -1  121.5196 # GBM ABB GBM
+angleparam    23    21    22  -1  102.3938 # ABB GBM ASN
+angleparam    23    24    29  -1   89.6921 # ABB GBM GBB
+angleparam    23    24    25  -1  140.2051 # ABB GBM PH1
+angleparam    24    29    30  -1   95.5214 # GBM GBB GBB
+angleparam    29    24    25  -1  113.0045 # GBB GBM PH1
+angleparam    29    30    31  -1   90.7842 # GBB GBB GBB
+angleparam    30    31    32 10.0 130.0000 # GBB GBB GBM
+angleparam    31    32    35 10.0 130.0000 # GBB GBM GBM
+angleparam    31    32    33  -1  112.7018 # GBB GBM LY1
+angleparam    32    35    37 10.0 130.0000 # GBM GBM GBM
+angleparam    35    32    33  -1  133.5285 # GBM GBM LY1
+angleparam    32    35    36  -1  116.8292 # GBM GBM ASN
+angleparam    35    37    39 10.0 130.0000 # GBM GBM GBB
+angleparam    37    35    36  -1  131.3794 # GBM GBM ASN
+angleparam    35    37    38  -1   76.8868 # GBM GBM PRO
+angleparam    37    39    40 10.0 130.0000 # GBM GBB GBM
+angleparam    39    37    38  -1  128.3838 # GBB GBM PRO
+angleparam    39    40    42 10.0 130.0000 # GBB GBM GBB
+angleparam    39    40    41  -1  119.3434 # GBB GBM ILE
+angleparam    40    42    43 10.0 130.0000 # GBM GBB GBM
+angleparam    42    40    41  -1  118.4246 # GBB GBM ILE
+angleparam    42    43    45 10.0 130.0000 # GBB GBM GBM
+angleparam    42    43    44  -1  102.1056 # GBB GBM ASN
+angleparam    43    45    47 10.0 130.0000 # GBM GBM GBM
+angleparam    45    43    44  -1   96.5378 # GBM GBM ASN
+angleparam    43    45    46  -1  102.6901 # GBM GBM THR
+angleparam    45    47    49 10.0 130.0000 # GBM GBM GBB
+angleparam    47    45    46  -1  136.4951 # GBM GBM THR
+angleparam    45    47    48  -1  105.7981 # GBM GBM SER
+angleparam    47    49    50  -1  129.7631 # GBM GBB ABB
+angleparam    49    47    48  -1  151.3992 # GBB GBM SER
+angleparam    49    50    51  -1  116.5917 # GBB ABB GBB
+angleparam    50    51    52  -1   99.5021 # ABB GBB GBM
+angleparam    51    52    54  -1  114.5588 # GBB GBM GBM
+angleparam    51    52    53  -1  126.8648 # GBB GBM SER
+angleparam    52    54    56 10.0 130.0000 # GBM GBM GBB
+angleparam    54    52    53  -1   93.3114 # GBM GBM SER
+angleparam    52    54    55  -1  147.7581 # GBM GBM ASN
+angleparam    54    56    57 10.0 130.0000 # GBM GBB GBM
+angleparam    56    54    55  -1   99.6487 # GBB GBM ASN
+angleparam    56    57    59 10.0 130.0000 # GBB GBM ABB
+angleparam    56    57    58  -1  106.9902 # GBB GBM SER
+angleparam    57    59    60 10.0 130.0000 # GBM ABB GBM
+angleparam    59    57    58  -1  119.2292 # ABB GBM SER
+angleparam    59    60    62 10.0 130.0000 # ABB GBM GBM
+angleparam    59    60    61  -1  144.3063 # ABB GBM SER
+angleparam    60    62    64 10.0 130.0000 # GBM GBM GBM
+angleparam    62    60    61  -1  115.8737 # GBM GBM SER
+angleparam    60    62    63  -1  113.0060 # GBM GBM SER
+angleparam    62    64    66 10.0 130.0000 # GBM GBM GBM
+angleparam    64    62    63  -1   95.7647 # GBM GBM SER
+angleparam    62    64    65  -1  142.6762 # GBM GBM ASN
+angleparam    64    66    69 10.0 130.0000 # GBM GBM GBB
+angleparam    66    64    65  -1  118.6460 # GBM GBM ASN
+angleparam    64    66    67  -1   82.1040 # GBM GBM AR1
+angleparam    66    69    70 10.0 130.0000 # GBM GBB GBM
+angleparam    69    66    67  -1  131.2110 # GBB GBM AR1
+angleparam    69    70    72 10.0 130.0000 # GBB GBM GBM
+angleparam    69    70    71  -1  104.0730 # GBB GBM ASN
+angleparam    70    72    74  -1   97.0828 # GBM GBM GBM
+angleparam    72    70    71  -1  141.2490 # GBM GBM ASN
+angleparam    70    72    73  -1  105.7362 # GBM GBM SER
+angleparam    72    74    76  -1  122.7241 # GBM GBM GBB
+angleparam    74    72    73  -1  135.0714 # GBM GBM SER
+angleparam    72    74    75  -1   94.7926 # GBM GBM ASN
+angleparam    74    76    77  -1  129.8154 # GBM GBB GBM
+angleparam    76    74    75  -1  142.4168 # GBB GBM ASN
+angleparam    76    77    81  -1  112.8979 # GBB GBM GBM
+angleparam    76    77    78  -1  149.3797 # GBB GBM TR1
+angleparam    77    81    83  -1  123.4362 # GBM GBM GBM
+angleparam    81    77    78  -1   95.1018 # GBM GBM TR1
+angleparam    77    81    82  -1  119.3198 # GBM GBM SER
+angleparam    81    83    87 10.0 130.0000 # GBM GBM GBM
+angleparam    83    81    82  -1   94.6729 # GBM GBM SER
+angleparam    81    83    84  -1  106.7858 # GBM GBM TR1
+angleparam    83    87    89 10.0 130.0000 # GBM GBM GBM
+angleparam    87    83    84  -1  132.6127 # GBM GBM TR1
+angleparam    83    87    88  -1  109.6195 # GBM GBM SER
+angleparam    87    89    91 10.0 130.0000 # GBM GBM GBM
+angleparam    89    87    88  -1   98.9308 # GBM GBM SER
+angleparam    87    89    90  -1  105.9744 # GBM GBM ASN
+angleparam    89    91    94 10.0 130.0000 # GBM GBM GBM
+angleparam    91    89    90  -1  104.2577 # GBM GBM ASN
+angleparam    89    91    92  -1  140.9704 # GBM GBM LY1
+angleparam    91    94    96 10.0 130.0000 # GBM GBM GBM
+angleparam    94    91    92  -1  103.2657 # GBM GBM LY1
+angleparam    91    94    95  -1   80.1059 # GBM GBM PRO
+angleparam    94    96   100 10.0 130.0000 # GBM GBM GBM
+angleparam    96    94    95  -1  144.3132 # GBM GBM PRO
+angleparam    94    96    97  -1  116.8407 # GBM GBM HI1
+angleparam    96   100   103 10.0 130.0000 # GBM GBM GBM
+angleparam   100    96    97  -1  149.7710 # GBM GBM HI1
+angleparam    96   100   101  -1  110.1761 # GBM GBM LY1
+angleparam   100   103   105 10.0 130.0000 # GBM GBM GBM
+angleparam   103   100   101  -1  117.3294 # GBM GBM LY1
+angleparam   100   103   104  -1  105.6695 # GBM GBM ASN
+angleparam   103   105   107 10.0 130.0000 # GBM GBM GBB
+angleparam   105   103   104  -1   97.9877 # GBM GBM ASN
+angleparam   103   105   106  -1  142.0123 # GBM GBM ASP
+angleparam   105   107   108 10.0 130.0000 # GBM GBB GBM
+angleparam   107   105   106  -1   89.6866 # GBB GBM ASP
+angleparam   107   108   113  -1   91.3325 # GBB GBM GBM
+angleparam   107   108   109  -1  147.3502 # GBB GBM PH1
+angleparam   108   113   117  -1   88.5586 # GBM GBM GBM
+angleparam   113   108   109  -1  116.9840 # GBM GBM PH1
+angleparam   108   113   114  -1  144.2513 # GBM GBM HI1
+angleparam   113   117   119  -1   89.2457 # GBM GBM GBM
+angleparam   117   113   114  -1  121.5702 # GBM GBM HI1
+angleparam   113   117   118  -1  113.0705 # GBM GBM SER
+angleparam   117   119   121  -1   98.5397 # GBM GBM GBB
+angleparam   119   117   118  -1  121.1803 # GBM GBM SER
+angleparam   117   119   120  -1   93.6108 # GBM GBM ASP
+angleparam   119   121   122 10.0 130.0000 # GBM GBB GBM
+angleparam   121   119   120  -1  166.3045 # GBB GBM ASP
+angleparam   121   122   124 10.0 130.0000 # GBB GBM GBM
+angleparam   121   122   123  -1  101.8508 # GBB GBM SER
+angleparam   122   124   129 10.0 130.0000 # GBM GBM GBM
+angleparam   124   122   123  -1  110.1724 # GBM GBM SER
+angleparam   122   124   125  -1  102.7295 # GBM GBM TY1
+angleparam   124   129   133 10.0 130.0000 # GBM GBM GBM
+angleparam   129   124   125  -1  142.6124 # GBM GBM TY1
+angleparam   124   129   130  -1  106.2903 # GBM GBM HI1
+angleparam   129   133   135 10.0 130.0000 # GBM GBM GBM
+angleparam   133   129   130  -1   92.4309 # GBM GBM HI1
+angleparam   129   133   134  -1  138.6011 # GBM GBM ILE
+angleparam   133   135   137 10.0 130.0000 # GBM GBM GBM
+angleparam   135   133   134  -1  117.1709 # GBM GBM ILE
+angleparam   133   135   136  -1  124.8923 # GBM GBM THR
+angleparam   135   137   142 10.0 130.0000 # GBM GBM GBM
+angleparam   137   135   136  -1  120.3252 # GBM GBM THR
+angleparam   135   137   138  -1  117.0521 # GBM GBM PH1
+angleparam   137   142   146 10.0 130.0000 # GBM GBM GBB
+angleparam   142   137   138  -1  139.4054 # GBM GBM PH1
+angleparam   137   142   143  -1  105.7268 # GBM GBM HI1
+angleparam   142   146   147 10.0 130.0000 # GBM GBB GBM
+angleparam   146   142   143  -1  125.9871 # GBB GBM HI1
+angleparam   146   147   149 10.0 130.0000 # GBB GBM GBM
+angleparam   146   147   148  -1  101.2671 # GBB GBM ASP
+angleparam   147   149   151 10.0 130.0000 # GBM GBM GBM
+angleparam   149   147   148  -1  112.1801 # GBM GBM ASP
+angleparam   147   149   150  -1   87.5307 # GBM GBM ASN
+angleparam   149   151   153 10.0 130.0000 # GBM GBM GBM
+angleparam   151   149   150  -1  127.3535 # GBM GBM ASN
+angleparam   149   151   152  -1  138.3929 # GBM GBM ASN
+angleparam   151   153   155 10.0 130.0000 # GBM GBM GBM
+angleparam   153   151   152  -1   97.7503 # GBM GBM ASN
+angleparam   151   153   154  -1  106.9899 # GBM GBM SER
+angleparam   153   155   158 10.0 130.0000 # GBM GBM GBM
+angleparam   155   153   154  -1  140.1155 # GBM GBM SER
+angleparam   153   155   156  -1  101.3496 # GBM GBM LY1
+angleparam   155   158   160 10.0 130.0000 # GBM GBM GBM
+angleparam   158   155   156  -1  120.1329 # GBM GBM LY1
+angleparam   155   158   159  -1   84.0393 # GBM GBM PRO
+angleparam   158   160   163 10.0 130.0000 # GBM GBM GBM
+angleparam   160   158   159  -1  130.1160 # GBM GBM PRO
+angleparam   158   160   161  -1  108.9738 # GBM GBM LY1
+angleparam   160   163   165 10.0 130.0000 # GBM GBM GBB
+angleparam   163   160   161  -1  132.5714 # GBM GBM LY1
+angleparam   160   163   164  -1   82.8522 # GBM GBM PRO
+angleparam   163   165   166 10.0 130.0000 # GBM GBB GBB
+angleparam   165   163   164  -1  131.0131 # GBB GBM PRO
+angleparam   165   166   167 10.0 130.0000 # GBB GBB GBM
+angleparam   166   167   169 10.0 130.0000 # GBB GBM GBM
+angleparam   166   167   168  -1   82.0695 # GBB GBM ASN
+angleparam   167   169   171 10.0 130.0000 # GBM GBM GBB
+angleparam   169   167   168  -1  124.0820 # GBM GBM ASN
+angleparam   167   169   170  -1  109.9001 # GBM GBM SER
+angleparam   169   171   172 10.0 130.0000 # GBM GBB GBM
+angleparam   171   169   170  -1  114.6321 # GBB GBM SER
+angleparam   171   172   174 10.0 130.0000 # GBB GBM GBM
+angleparam   171   172   173  -1  106.9419 # GBB GBM ASN
+angleparam   172   174   177 10.0 130.0000 # GBM GBM GBB
+angleparam   174   172   173  -1   94.5625 # GBM GBM ASN
+angleparam   172   174   175  -1   98.8771 # GBM GBM AR1
+angleparam   174   177   178 10.0 130.0000 # GBM GBB GBM
+angleparam   177   174   175  -1  130.0191 # GBB GBM AR1
+angleparam   177   178   180 10.0 130.0000 # GBB GBM GBM
+angleparam   177   178   179  -1  103.7158 # GBB GBM ASN
+angleparam   178   180   182 10.0 130.0000 # GBM GBM GBB
+angleparam   180   178   179  -1  135.7893 # GBM GBM ASN
+angleparam   178   180   181  -1   98.4451 # GBM GBM ASN
+angleparam   180   182   183 10.0 130.0000 # GBM GBB GBM
+angleparam   182   180   181  -1  131.2954 # GBB GBM ASN
+angleparam   182   183   185 10.0 130.0000 # GBB GBM GBB
+angleparam   182   183   184  -1  150.6803 # GBB GBM ASP
+angleparam   183   185   186 10.0 130.0000 # GBM GBB ABB
+angleparam   185   183   184  -1   95.6147 # GBB GBM ASP
+angleparam   185   186   187 10.0 130.0000 # GBB ABB GBM
+angleparam   186   187   189 10.0 130.0000 # ABB GBM GBM
+angleparam   186   187   188  -1  123.3553 # ABB GBM SER
+angleparam   187   189   191 10.0 130.0000 # GBM GBM GBM
+angleparam   189   187   188  -1  101.0715 # GBM GBM SER
+angleparam   187   189   190  -1  148.1058 # GBM GBM SER
+angleparam   189   191   195 10.0 130.0000 # GBM GBM GBM
+angleparam   191   189   190  -1   93.0582 # GBM GBM SER
+angleparam   189   191   192  -1   99.5121 # GBM GBM HI1
+angleparam   191   195   199 10.0 130.0000 # GBM GBM GBM
+angleparam   195   191   192  -1  122.2913 # GBM GBM HI1
+angleparam   191   195   196  -1  104.4186 # GBM GBM HI1
+angleparam   195   199   203 10.0 130.0000 # GBM GBM GBM
+angleparam   199   195   196  -1  153.2418 # GBM GBM HI1
+angleparam   195   199   200  -1  144.1105 # GBM GBM HI1
+angleparam   199   203   207 10.0 130.0000 # GBM GBM GBM
+angleparam   203   199   200  -1   93.4812 # GBM GBM HI1
+angleparam   199   203   204  -1  118.3595 # GBM GBM HI1
+angleparam   203   207   211 10.0 130.0000 # GBM GBM GBM
+angleparam   207   203   204  -1  138.8525 # GBM GBM HI1
+angleparam   203   207   208  -1  114.4760 # GBM GBM HI1
+angleparam   211   207   208  -1  121.1579 # GBM GBM HI1
+angleparam   207   211   212  -1  146.1904 # GBM GBM HI1
+angleparam    15    16    17  -1  123.1776 # GBM HI1 HI2
+angleparam    15    16    18  -1  135.1273 # GBM HI1 HI3
+angleparam    24    25    26  -1  111.8074 # GBM PH1 PH2
+angleparam    24    25    28  -1  153.4539 # GBM PH1 PH4
+angle         25    26    27               # PH1 PH2 PH3
+angleparam    26    27    28  0.0  90.0000 # PH2 PH3 PH4
+angle         27    28    25               # PH3 PH4 PH1
+angleparam    32    33    34  -1  154.6995 # GBM LY1 LY2
+angleparam    66    67    68  -1  148.8485 # GBM AR1 AR2
+angleparam    77    78    79  -1  110.6061 # GBM TR1 TR2
+angleparam    77    78    80  -1  138.7706 # GBM TR1 TR3
+angleparam    83    84    85  -1   90.4007 # GBM TR1 TR2
+angleparam    83    84    86  -1  121.3634 # GBM TR1 TR3
+angleparam    91    92    93  -1  158.2734 # GBM LY1 LY2
+angleparam    96    97    98  -1  119.0382 # GBM HI1 HI2
+angleparam    96    97    99  -1  163.5423 # GBM HI1 HI3
+angleparam   100   101   102  -1  131.6067 # GBM LY1 LY2
+angleparam   108   109   110  -1  132.9665 # GBM PH1 PH2
+angleparam   108   109   112  -1  124.0666 # GBM PH1 PH4
+angle        109   110   111               # PH1 PH2 PH3
+angleparam   110   111   112  0.0  90.0000 # PH2 PH3 PH4
+angle        111   112   109               # PH3 PH4 PH1
+angleparam   113   114   115  -1  127.6394 # GBM HI1 HI2
+angleparam   113   114   116  -1  127.2031 # GBM HI1 HI3
+angleparam   124   125   126  -1  121.8252 # GBM TY1 TY2
+angleparam   124   125   128  -1  131.5871 # GBM TY1 TY4
+angle        125   126   127               # TY1 TY2 TY3
+angleparam   126   127   128  0.0  90.0000 # TY2 TY3 TY4
+angle        127   128   125               # TY3 TY4 TY1
+angleparam   129   130   131  -1  122.3594 # GBM HI1 HI2
+angleparam   129   130   132  -1  131.5739 # GBM HI1 HI3
+angleparam   137   138   139  -1  126.6622 # GBM PH1 PH2
+angleparam   137   138   141  -1  130.6170 # GBM PH1 PH4
+angle        138   139   140               # PH1 PH2 PH3
+angleparam   139   140   141  0.0  90.0000 # PH2 PH3 PH4
+angle        140   141   138               # PH3 PH4 PH1
+angleparam   142   143   144  -1  125.5306 # GBM HI1 HI2
+angleparam   142   143   145  -1  122.4737 # GBM HI1 HI3
+angleparam   155   156   157  -1  156.9921 # GBM LY1 LY2
+angleparam   160   161   162  -1  169.0990 # GBM LY1 LY2
+angleparam   174   175   176  -1  140.0680 # GBM AR1 AR2
+angleparam   191   192   193  -1  122.0539 # GBM HI1 HI2
+angleparam   191   192   194  -1  131.4339 # GBM HI1 HI3
+angleparam   195   196   197  -1  127.3895 # GBM HI1 HI2
+angleparam   195   196   198  -1  122.7174 # GBM HI1 HI3
+angleparam   199   200   201  -1  136.4534 # GBM HI1 HI2
+angleparam   199   200   202  -1  125.2074 # GBM HI1 HI3
+angleparam   203   204   205  -1  117.9466 # GBM HI1 HI2
+angleparam   203   204   206  -1  162.2915 # GBM HI1 HI3
+angleparam   207   208   209  -1  117.8586 # GBM HI1 HI2
+angleparam   207   208   210  -1  142.4420 # GBM HI1 HI3
+angleparam   211   212   213  -1  130.2049 # GBM HI1 HI2
+angleparam   211   212   214  -1  128.2417 # GBM HI1 HI3
+
+dihedralparam     25    26    27    28   50.0 1 180 0.0 # PH1-PH2-PH3-PH4
+dihedralparam    109   110   111   112   50.0 1 180 0.0 # PH1-PH2-PH3-PH4
+dihedralparam    125   126   127   128   50.0 1 180 0.0 # TY1-TY2-TY3-TY4
+dihedralparam    138   139   140   141   50.0 1 180 0.0 # PH1-PH2-PH3-PH4
